@@ -1,1 +1,1 @@
-{"date":"20261207","weekStart":"20261207","days":1,"rule":{"maWeeks":26,"volWeeks":5,"volRatio":1.5,"minValue":50000000},"scanned":1989,"list":[],"updatedAt":"2026-12-08T00:46:01.609Z"}
+{"date":"20261208","weekStart":"20261207","days":2,"rule":{"maWeeks":26,"volWeeks":5,"volRatio":1.5,"minValue":50000000},"scanned":1989,"list":[{"id":"3685","name":"元創精密","market":"上櫃","close":33.9,"ma":33.67,"above":0.7,"week":6.6,"vol":1.6,"value":0.64}],"updatedAt":"2026-12-08T20:50:14.390Z"}
